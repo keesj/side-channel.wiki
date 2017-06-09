@@ -1,5 +1,7 @@
 The Chipwhisperer started as the first open hardware accesible hardware exploitation tool. 
 
+![CW overview](https://raw.githubusercontent.com/keesj/side-channel/master/ChipWhispererLite.png)
+
 It contains a good portion of hardware(usb chip + FPGA + ADC + LNA) and software to allow different type of attacks. 
 
 Attacks possible "out of the box" 
