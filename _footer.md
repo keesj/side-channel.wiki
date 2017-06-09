@@ -1,0 +1,2 @@
+<!-- Place this tag where you want the button to render. -->
+<a class="github-button" href="https://github.com/keesj/side-channel" data-icon="octicon-star" data-show-count="true" aria-label="Star keesj/side-channel on GitHub">Star</a>
