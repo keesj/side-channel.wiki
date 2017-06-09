@@ -22,7 +22,7 @@ The what and why of performing side channel attacks
 ---updates
 --Crypto
 
-## techniques besides side channel
+## Techniques besides side channel
 
 Techniques
 -Overflow/dos
@@ -70,7 +70,7 @@ Techniques
 
 ## Hardware tools
 
--Chip whisperer
+- [[Chipwhisperer]]
 -Bus pirate
 -FDTI and clones
 -FPGA (Implementing a protocol)
