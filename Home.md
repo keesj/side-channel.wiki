@@ -73,6 +73,7 @@ Techniques
 -Bus pirate
 -FDTI and clones
 -FPGA (Implementing a protocol)
+-Wireless (RF)
 
 ## Interface bypass
 
