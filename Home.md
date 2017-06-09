@@ -1,6 +1,6 @@
 # Information and resource about hardware security
 
-
+About this wiki. This wiki was created by keesj and his hosted http://mm.mmapps.net using jingo and back-up on github
 # Architecture
 
 The what and why of performing side channel attacks
