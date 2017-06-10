@@ -17,7 +17,7 @@ The what and why of performing side channel attacks
 
 ## Learning about security problems in embedded devices
 
---Recurring problems
+--[[Recurring problems]]
 --Inherent problems
 ---updates
 --Crypto
