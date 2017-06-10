@@ -1,6 +1,6 @@
 # Information and resource about hardware security
 
-
+This is a wiki!
 
 # Architecture
 
