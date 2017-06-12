@@ -46,6 +46,7 @@ The what and why of hardware securit
 
 
 ## Hardware techniques
+
 -DPA/SPA
 -Oscilloscopes
 -Logic analyzer
@@ -95,3 +96,8 @@ The what and why of hardware securit
 -Calling conventions
 -Creating a payload
 -Information about processes
+
+## Hardware challenges
+
+* Riscure hardware challenge
+* ChipWhispere capture the flag
