@@ -77,22 +77,24 @@ The what and why of hardware security
 
 ## Interface bypass
 
--In binaries
--Kernel interface
--Pop a shell
+* In binaries
+* Kernel interface
+* Pop a shell
 
 ## Android
---adbd and gdb support
+
+* adbd and gdb support
 
 ## The network
---DNS/ARP
+
+* DNS/ARP
 
 ## Learning material
 
--Assembly basics
--Calling conventions
--Creating a payload
--Information about processes
+* Assembly basics
+* Calling conventions
+* Creating a payload
+* Information about processes
 
 ## Hardware challenges
 
