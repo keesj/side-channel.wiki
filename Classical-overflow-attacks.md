@@ -4,5 +4,5 @@
 
 # Training
 
-* ioarm
+* IOarm wargame
 * [protostar (arm variant)](https://github.com/VerSprite/exploit-exercises-arm)
