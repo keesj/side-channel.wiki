@@ -24,9 +24,7 @@ The what and why of hardware security
 
 ## Software techniques
 
-
-* Overflow/dos
- * Classical
+* [[Classical overflow attacks]]
 * ret2libc
 * Impersonation
 * reverse engineering
