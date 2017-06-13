@@ -35,7 +35,7 @@ The what and why of hardware securit
 
 ## Hardware techniques 
 
-* DPA/SPA
+* [[DPA/SPA]]
 * Fault injection
 * Memory corruption/Rowhammer
 * JTAG
