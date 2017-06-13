@@ -5,4 +5,4 @@
 # Training
 
 * ioarm
-* protostar (also arm varian)
+* [protostar (arm variant)](https://github.com/VerSprite/exploit-exercises-arm)
