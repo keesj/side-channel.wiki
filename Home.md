@@ -99,3 +99,7 @@ The what and why of hardware security
 
 * Riscure hardware challenge
 * ChipWhispere capture the flag
+
+## Resources
+
+[[External links]] and what does not fit here
