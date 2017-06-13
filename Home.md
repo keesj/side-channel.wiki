@@ -45,14 +45,18 @@ The what and why of hardware security
 * Attacking embedded hardware(serial/jtag/mmc/usb/net)
 
 
-## Hardware techniques
+## Hardware tools
 
--DPA/SPA
--Oscilloscopes
--Logic analyzer
--FPGA
--FPGA +ADC/DAC
--RF/SDR
+* Oscilloscopes
+* Logic analyzer
+* FPGA
+* FPGA +ADC/DAC
+* RF/SDR
+* [[Chipwhisperer]]
+* Bus pirate
+* FTDI and clones
+* FPGA (Implementing a protocol)
+* Wireless (RF)
 
 ## Tools and tricks
 
@@ -70,13 +74,6 @@ The what and why of hardware security
  * ssh,netcat,vim,sed,awk,grep,strings,gdb,readelf,hexdump,file
 * Documenting/annotating code
 
-## Hardware tools
-
-- [[Chipwhisperer]]
--Bus pirate
--FTDI and clones
--FPGA (Implementing a protocol)
--Wireless (RF)
 
 ## Interface bypass
 
