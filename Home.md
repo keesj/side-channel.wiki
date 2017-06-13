@@ -1,10 +1,10 @@
-# Information and resource about hardware security
+# Information and resources about hardware security
 
 This is a wiki!
 
 # Architecture
 
-The what and why of hardware securit
+The what and why of hardware security
 
 ## Goals of attacks
 
