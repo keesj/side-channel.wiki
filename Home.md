@@ -89,7 +89,7 @@ The what and why of hardware security
 
 ## Learning material
 
-* Assembly basics
+* [[Assembly basics]]
 * Calling conventions
 * Creating a payload
 * Information about processes
