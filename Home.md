@@ -70,7 +70,7 @@ The what and why of hardware security
 * gdb hooks
 * as root/the linux system
  * ssh,netcat,vim,sed,awk,grep,strings,gdb,readelf,hexdump,file
-* Annotating code
+* [[Annotating code]]
 * Writing documentation
 * Collaboration
 * [[LXC containers]]
