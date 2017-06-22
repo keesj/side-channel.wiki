@@ -94,7 +94,7 @@ The what and why of hardware security
 
 * [[Assembly basics]]
 * Calling conventions
-* Creating a payload
+* [[Creating a payload]]
 * Information about processes
 
 ## Hardware challenges
