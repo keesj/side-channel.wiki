@@ -47,7 +47,7 @@ The what and why of hardware security
 
 * Oscilloscopes
 * Logic analyzer
-* FPGA
+* [[FPGA]]
 * FPGA +ADC/DAC
 * [[Software Defined Radio]] SDR/RF
 * [[Chipwhisperer]]
