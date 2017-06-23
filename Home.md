@@ -49,7 +49,7 @@ The what and why of hardware security
 * Logic analyzer
 * FPGA
 * FPGA +ADC/DAC
-* RF/SDR
+* [[Software Defined Radio]] SDR/RF
 * [[Chipwhisperer]]
 * Bus pirate
 * FTDI and clones
