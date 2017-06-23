@@ -1,4 +1,4 @@
 # Resources
 
-* [you'll become an angr pro])https://docs.angr.io/docs/overview.html) and be able to fold binaries to your whim.
+* [you'll become an angr pro](https://docs.angr.io/docs/overview.html) and be able to fold binaries to your whim.
 * radare2 of course
