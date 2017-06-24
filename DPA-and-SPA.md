@@ -28,5 +28,5 @@ to get different information about the operation: the Time it takes, finding dat
 
 # Books/documents
 
-* [Differen tial Power Analysis](http://www.cse.msstate.edu/~ramkumar/DPA.pdf)
+* [Differential Power Analysis](http://www.cse.msstate.edu/~ramkumar/DPA.pdf)
 * [dpabook](http://dpabook.iaik.tugraz.at/)
