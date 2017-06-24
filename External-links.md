@@ -5,4 +5,6 @@
 * [Wiki devoted to information about digital forensics](http://forensicswiki.org/wiki/Main_Pagehttp://forensicswiki.org/wiki/Main_Page)
 
 Needs research:
-https://github.com/vivisect/vivisect (static analisys tool related to r2)
+
+* [static analisys tool related to r2](https://github.com/vivisect/vivisect)
+* [github repo with sca tools/pointers](https://github.com/SideChannelMarvels)
