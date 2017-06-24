@@ -96,12 +96,8 @@ The what and why of hardware security
 * Calling conventions
 * [[Creating a payload]]
 * Information about processes
+* [[Hardware challenges]]
 
-## Hardware challenges
-
-* Riscure hardware challenge
-* ChipWhispere capture the flag
-* [Micro corruption: web micro controller based hardware hacking CTF]](https://microcorruption.com/)
 
 
 ## Resources
