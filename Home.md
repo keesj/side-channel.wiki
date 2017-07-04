@@ -41,7 +41,7 @@ The what and why of hardware security
 * Attacking embedded software/firmware
 * Getting the firmware
 * Attacking embedded hardware(serial/jtag/mmc/usb/net)
-* [Flush reload](Fush-reload-side-channel)
+* [Flush reload](Flush-reload-side-channel)
 
 
 ## Hardware tools
