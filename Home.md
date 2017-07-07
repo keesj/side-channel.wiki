@@ -28,7 +28,7 @@ The what and why of hardware security
 * [[ReturnOrientedProgramming]]
 * Impersonation
 * [[Reverse Engineering]]
-* Fuzzing
+* [[Fuzzing]]
 * Design problems (algorithm usage/RNG/entropy/trust)
 
 ## Hardware techniques 
