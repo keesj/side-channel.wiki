@@ -18,7 +18,7 @@ The what and why of hardware security
 ## Security problems in embedded devices
 
 * [[Recurring problems]]
-* [Inherent Security Problems]
+* [[Inherent Security Problems]]
 * updates
 * Crypto
 
