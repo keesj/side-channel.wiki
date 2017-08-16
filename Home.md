@@ -70,7 +70,8 @@ The what and why of hardware security
 * ld_preload
 * gdb hooks
 * as root/the linux system
- * ssh,netcat,vim,sed,awk,grep,strings,gdb,readelf,hexdump,file
+* ssh,netcat,vim,sed,awk,grep,strings,gdb,readelf,hexdump,file
+* [[Valgrind]] dynamic analysis tools 
 * [[Annotating code]]
 * [Writing documentation](Writing documentation / Collaborative editing)
 * [[LXC containers]]
