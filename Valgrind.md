@@ -7,3 +7,6 @@ From an exploitation / reverse engineering point of view it offers nices insight
 valgrind --tool=callgrind --dump-instr=yes ./mybinary 0123456789abcdef
 kcachegrind callgrind.out.11921
 ```
+
+In the example bellow you see kcachegrind executed on a binary. 
+![kcachegrind running](https://raw.githubusercontent.com/keesj/side-channel/master/contents/kcachegrind.png)
