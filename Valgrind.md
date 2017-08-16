@@ -8,5 +8,6 @@ valgrind --tool=callgrind --dump-instr=yes ./mybinary 0123456789abcdef
 kcachegrind callgrind.out.11921
 ```
 
-In the example bellow you see kcachegrind executed on a binary. 
+In the example bellow you see kcachegrind executed on a binary and you can see things like areas of the code used. number of invocation of a method and time spend on different areas.
+
 ![kcachegrind running](https://raw.githubusercontent.com/keesj/side-channel/master/contents/kcachegrind.png)
