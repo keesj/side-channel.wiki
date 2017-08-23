@@ -61,7 +61,7 @@ The what and why of hardware security
 
 * Compiler
 * Linker
-* Debugger(s) ([[gdb]] / radare/ [[pwndbg]])
+* [[Debuggers]]
 * Radar2 hex edit
 * Serial/tty/ts
 * Python
