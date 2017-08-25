@@ -63,7 +63,7 @@ The what and why of hardware security
 * Linker
 * [[Debuggers]]
 * Radar2 hex edit
-* Serial/tty/ts
+* [[Serial]]/tty/ts
 * Python
  * struct/exect/ctype
 * libulator
