@@ -65,7 +65,7 @@ The what and why of hardware security
 * Radar2 hex edit
 * [[Serial]]/tty/ts
 * Python
- * struct/exect/ctype
+ * struct/exect/ctype/pwntools
 * libulator
 * ld_preload
 * gdb hooks
