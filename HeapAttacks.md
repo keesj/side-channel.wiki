@@ -1,0 +1,3 @@
+Attacking the heap is a little different from a normal stack overflow attack. This is because generally the heap will not contain code or things like the return address of a function. 
+
+Heap attacks therefore often need to first modify pointers present in the heap to point to a different place and override data located there (e.g. make a pointer in the heap point to the GOT table and overwrite a function pointer stored there).
