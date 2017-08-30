@@ -76,6 +76,7 @@ The what and why of hardware security
 * [Writing documentation](Writing documentation / Collaborative editing)
 * [[LXC containers]]
 * [[SysAdmin]]
+* [[SideChannelSoftware]] Side channel software
 
 ## Interface bypass
 
