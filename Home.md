@@ -26,6 +26,7 @@ The what and why of hardware security
 
 * [[Classical overflow attacks]]
 * [[ReturnOrientedProgramming]]
+* [[HeapAttacs]]
 * Impersonation
 * [[Reverse Engineering]]
 * [[Fuzzing]]
