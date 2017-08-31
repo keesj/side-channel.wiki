@@ -53,6 +53,7 @@ The what and why of hardware security
 * FPGA +ADC/DAC
 * [[Software Defined Radio]] SDR/RF
 * [[Chipwhisperer]]
+* https://hydrabus.com/
 * Bus pirate
 * FTDI and clones
 * FPGA (Implementing a protocol)
