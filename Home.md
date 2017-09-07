@@ -21,6 +21,7 @@ The what and why of hardware security
 * [[Inherent Security Problems]]
 * updates
 * Crypto
+* [[RecurringOnTheHardware]]
 
 ## Software techniques
 
