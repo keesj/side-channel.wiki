@@ -5,4 +5,4 @@ Security problems that are Inherent.
 * C code/stack for being an abtraction
 * Memory from being restrained
 * On device En/Decryption needing to have access to keys
-* It being hard to get something working in the first place, security commint second
+* It being hard to get something working in the first place, security comming second
