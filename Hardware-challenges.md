@@ -1,6 +1,7 @@
 # Resources
 
-* Riscure hardware challenge
+* Riscure hardware challenge (2016)
+* [[Rhme-2017]]
 * ChipWhispere capture the flag
 * [Micro corruption: web micro controller based hardware hacking CTF]](https://microcorruption.com/)
 
