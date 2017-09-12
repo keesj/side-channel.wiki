@@ -13,3 +13,8 @@ Hardware
 * [HackRF](https://greatscottgadgets.com/hackrf/)
 * [Many STL SRD dongles](http://www.rtl-sdr.com/)
 * [Blade RF](https://www.nuand.com/)
+
+Side channel:
+Tempest attack against crypto
+
+https://www.theregister.co.uk/2017/06/23/aes_256_cracked_50_seconds_200_kit/
