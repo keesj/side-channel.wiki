@@ -80,6 +80,7 @@ The what and why of hardware security
 * [[LXC containers]]
 * [[SysAdmin]]
 * [[SideChannelSoftware]] Side channel software
+* Witchcraft Compiler Collection https://github.com/endrazine/wcc
 
 ## Interface bypass
 
