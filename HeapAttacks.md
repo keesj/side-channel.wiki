@@ -9,3 +9,5 @@ and view the heap using ltrace and [villoc](https://github.com/wapiflapi/villoc)
 
 
 and understand gnu libc malloc thanks to esanfelix
+
+![](https://i.imgur.com/I54A6mD.png)
