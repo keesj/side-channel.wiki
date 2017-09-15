@@ -5,3 +5,7 @@ Heap attacks therefore often need to first modify pointers present in the heap t
 and view the heap using ltrace and [villoc](https://github.com/wapiflapi/villoc)
 
 ![](https://i.imgur.com/aUV6zpS.png)
+
+
+
+and understand gnu libc malloc thanks to esanfelix
