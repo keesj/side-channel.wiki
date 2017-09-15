@@ -2,6 +2,7 @@ Attacking the heap is a little different from a normal stack overflow attack. Th
 
 Heap attacks therefore often need to first modify pointers present in the heap to point to a different place and override data located there (e.g. make a pointer in the heap point to the GOT table and overwrite a function pointer stored there).
 
+# villoc 
 and view the heap using ltrace and [villoc](https://github.com/wapiflapi/villoc)
 
 ![](https://i.imgur.com/aUV6zpS.png)
@@ -9,5 +10,9 @@ and view the heap using ltrace and [villoc](https://github.com/wapiflapi/villoc)
 
 
 and understand gnu libc malloc thanks to esanfelix
+
+# libheap
+
+https://github.com/cloudburst/libheap
 
 ![](https://i.imgur.com/I54A6mD.png)
