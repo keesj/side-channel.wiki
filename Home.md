@@ -48,7 +48,7 @@ The what and why of hardware security
 
 ## Hardware tools
 
-* Oscilloscopes
+* [[Oscilloscopes]]
 * [[LogicAnalyzers]]
 * [[FPGA]]
 * FPGA +ADC/DAC
