@@ -1,4 +1,4 @@
-# Resource
+# Resources 
 
 https://insinuator.net/2016/03/how-to-crack-a-white-box-without-much-effort/ How to crash a whitebox witout much effort
 
