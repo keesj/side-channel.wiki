@@ -10,5 +10,5 @@ Soft cores:
 FPGA based hardware:
 
 CW https://newae.com/tools/chipwhisperer/
-Datenkrate http://datenkrake.org/
+Datenkrate http://datenkrake.org/ -> training https://toothless.co/trainings/
 Generic FPGA board like http://papilio.cc/
