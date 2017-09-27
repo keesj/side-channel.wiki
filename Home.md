@@ -41,7 +41,7 @@ The what and why of hardware security
 * JTAG
 * Timing attack
 * Attacking embedded software/firmware
-* Getting the firmware
+* [[GettingTheFirmware]]
 * Attacking embedded hardware(serial/jtag/mmc/usb/net)
 * [Flush reload](Flush-reload-side-channel)
 
@@ -59,6 +59,7 @@ The what and why of hardware security
 * FTDI and clones
 * FPGA (Implementing a protocol)
 * Wireless [[RF]]
+
 
 ## Tools and tricks
 
@@ -82,6 +83,7 @@ The what and why of hardware security
 * [[SideChannelSoftware]] Side channel software
 * Witchcraft Compiler Collection https://github.com/endrazine/wcc
 * [[SymbolicExecution]] 
+
 
 ## Interface bypass
 
