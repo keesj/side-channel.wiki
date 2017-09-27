@@ -6,3 +6,9 @@ Resources:
 
 Soft cores:
 * [ZPU very cool project impementing a CPU with RAM](https://github.com/zylin/zpu)
+
+FPGA based hardware:
+
+CW https://newae.com/tools/chipwhisperer/
+Datenkrate http://datenkrake.org/
+Generic FPGA board like http://papilio.cc/
