@@ -107,7 +107,7 @@ The what and why of hardware security
 * [[Creating a payload]]
 * Information about processes
 * [[Hardware challenges]]
-
+* Kernel related problems (and mitigations) https://github.com/hardenedlinux/grsecurity-101-tutorials/blob/master/kernel_mitigation.md
 ## Crypto
 
 * [[Whitebox]] (at attacks)
