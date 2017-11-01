@@ -7,6 +7,8 @@ rdiff-backup
 
 ## Network restrictions (APT)
 
+/etc/apt/conf.d/ something proxy does not work
+
 ssh server
 ssh -D 1080 my.home.server.com (socks 5 proxy running on server)
 
