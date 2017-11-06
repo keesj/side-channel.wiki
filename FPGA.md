@@ -5,7 +5,7 @@ Resources:
 * [MicroSemi PolarFire FPGA platform](https://www.microsemi.com/products/fpga-soc/fpgas) with a 50 Euro [creative board(https://www.microsemi.com/products/fpga-soc/design-resources/dev-kits/smartfusion2/future-creative-board)
 
 * [Building a CPLD based board (using kicad)](https://startingelectronics.org/projects/xilinx-CPLD-board/)
-* (Corespoding VHDL course)[https://startingelectronics.org/software/VHDL-CPLD-course/] 
+* [Corespoding VHDL course](https://startingelectronics.org/software/VHDL-CPLD-course/)
 
 Soft cores:
 * [ZPU very cool project impementing a CPU with RAM](https://github.com/zylin/zpu)
