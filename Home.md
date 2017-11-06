@@ -71,6 +71,7 @@ The what and why of hardware security
 * [[Serial]]/tty/ts
 * Python
  * struct/exect/ctype/pwntools
+* [Static code analysis](StatiCodeAnalisys)
 * libulator
 * ld_preload
 * gdb hooks
