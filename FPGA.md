@@ -4,6 +4,9 @@ Resources:
 * [Papilio FPGA Platform](http://papilio.cc/) Xilinx Spartan board with schematics and a whole IDE to "plug an play" with the ZPU core and much more
 * [MicroSemi PolarFire FPGA platform](https://www.microsemi.com/products/fpga-soc/fpgas) with a 50 Euro [creative board(https://www.microsemi.com/products/fpga-soc/design-resources/dev-kits/smartfusion2/future-creative-board)
 
+* [Building a CPLD based board (using kicad)](https://startingelectronics.org/projects/xilinx-CPLD-board/)
+* (Corespoding VHDL course)[https://startingelectronics.org/software/VHDL-CPLD-course/] 
+
 Soft cores:
 * [ZPU very cool project impementing a CPU with RAM](https://github.com/zylin/zpu)
 
