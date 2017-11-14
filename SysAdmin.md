@@ -5,35 +5,37 @@
 rdiff-backup
 
 
-## Network restrictions (APT)
 
-/etc/apt/conf.d/ something proxy does not work
+Hacking the network kinda safely
 
-ssh server
-ssh -D 1080 my.home.server.com (socks 5 proxy running on server)
+(1) Create an account (fwd) on the local machine that does not have any meaningfull permissions
 
-### install tsocks 
+(2) Allow ssh access from user to unprivileged account : ssh fwd@localhost should work
 
-mymachine:
-cd /tmp
-apt-get download tsocks
-scp *.deb server:
+(3) ssh to the machine that has no network and open a forward to your local ssh port and also enable your forward agent:
 
-on server:
-dpkg -i *.deb
+ssh -A -R 127.0.0.1:2222:127.0.0.1:22 remote-machine followed by ssh -p 2222 fwd@localhost should work
 
-vi /etc/tsocks.conf 
-server = 127.0.0.1
-server_type = 5
-server_port = 1080 
+ 
 
-next 
-tsocks apt-get update bla bla
+ 
 
-### pip / python
+(4) install proxychains on the remote-machine (apt-get download proxychains locally followed by scp *.deb to remote machine and dpkg -i *.deb)
 
-pip does not work with tsocks
+(5) Configure proxychain: edit /etc/proxychains.conf so the last line looks like   
 
-tsocks apt-get install proxychains
-vi /etc/proxychains.conf
-socks5 	127.0.0.1 1080
+ 
+
+socks5     127.0.0.1 1080
+
+(6) Start a sock5 proxy on the remote server (this requires to commands)
+
+ssh -A -R 127.0.0.1:2222:127.0.0.1:22 remote-machine
+
+ssh -D 1080 -p 2222 fwd@localhost
+
+(7)  apt-get install what you want using
+
+proxychains apt-get update
+
+proxychains apt-get upgrade
