@@ -21,17 +21,19 @@ should work
 
 ```
    # in ssh/config speak 
-   # mymachine
-   Host server
-   LocalForward 2222 127.0.0.1:22
-   ForwardAgent Yes
-   
-   # server
-   Host forwarch-machine-alias
-   HostName 127.0.0.0
-   User fwd
-   Port 2222
-   DynamicProxy 1080  
+# mymachine
+Host server
+User kees.jongenburger
+ForwardAgent yes
+RemoteForward 2222 localhost:22
+
+# remote machine
+Host forwarch-machine-alias
+User fwd
+HostName 127.0.0.1
+Port 2222
+DynamicForward 1080
+
 ```
 
  
