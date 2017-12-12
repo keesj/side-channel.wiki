@@ -61,3 +61,7 @@ ssh -D 1080 -p 2222 fwd@localhost
 proxychains apt-get update
 proxychains apt-get upgrade
 ```
+
+# Disk Full!
+
+Normally I do a du -k | sort -n to find the biggest files in the system and do a quick cleanup. The best utility I think remains kdirstat but it is becomming hard to install. If du -k | sort -n does not work I normally end up rediscovering ncdu. the pretty near command line interface to find big files
