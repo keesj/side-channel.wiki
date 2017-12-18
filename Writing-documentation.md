@@ -59,3 +59,7 @@ https://github.com/claudioc/jingo
 Javascript tools
 
 http://ckeditor.com/forums/CKEditor-3.x/Modern-Wiki-Editor  the editor used in many places
+
+
+For generating PDF reports 
+http://www.reportlab.com/ looks good (but may tool use latex pdflatex and similar)
