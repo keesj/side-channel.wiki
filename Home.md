@@ -85,6 +85,7 @@ The what and why of hardware security
 * [[SideChannelSoftware]] Side channel software
 * Witchcraft Compiler Collection https://github.com/endrazine/wcc
 * [[SymbolicExecution]] 
+* [[DeepLearning]]
 
 
 ## Interface bypass
