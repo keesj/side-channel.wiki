@@ -48,7 +48,7 @@ DynamicForward 1080
 
  
 
-* Install proxychains on the remote-machine (apt-get download proxychains locally followed by scp *.deb to remote machine and dpkg -i *.deb)
+Install proxychains on the remote-machine (apt-get download proxychains locally followed by scp *.deb to remote machine and dpkg -i *.deb)
 
 
 ```
@@ -57,14 +57,14 @@ scp *.deb server:
 root@server> dpkg -i *.deb
 ```
 
-* Configure proxychain: edit /etc/proxychains.conf so the last line looks like   
+Configure proxychain: edit /etc/proxychains.conf so the last line looks like   
 
 
 ```
 socks5     127.0.0.1 1080
 ```
 
-* Start a sock5 proxy on the remote server (this requires to commands)
+Start a sock5 proxy on the remote server (this requires to commands)
 
 
 ```
@@ -72,7 +72,7 @@ ssh -A -R 127.0.0.1:2222:127.0.0.1:22 remote-machine
 ssh -D 1080 -p 2222 fwd@localhost
 ```
 
-*  apt-get install what you want using
+apt-get install what you want using
 
 
 ```
