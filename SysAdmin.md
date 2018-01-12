@@ -8,11 +8,11 @@ rdiff-backup
 
 # Hacking the network kinda safely
 
-* Create an account (fwd) on the local machine that does not have any meaningfull permissions
+Create an account (fwd) on the local machine that does not have any meaningfull permissions
 
-* Allow ssh access from user to unprivileged account : ssh fwd@localhost should work
+Allow ssh access from user to unprivileged account : ssh fwd@localhost should work
 
-* ssh to the machine that has no network and open a forward to your local ssh port and also enable your forward agent:
+ssh to the machine that has no network and open a forward to your local ssh port and also enable your forward agent:
 
 
 ```
