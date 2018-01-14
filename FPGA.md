@@ -10,6 +10,8 @@ Resources:
 Soft cores:
 * [ZPU very cool project impementing a CPU with RAM](https://github.com/zylin/zpu)
 
+* UsiICE40 on the Raspberry pi  https://opentechlab.org.uk/videos:013:notes
+* very nice intro in the open fpga tools and how they work https://www.youtube.com/watch?v=UMDcnwZA2YE
 FPGA based hardware:
 
 CW https://newae.com/tools/chipwhisperer/
