@@ -5,4 +5,5 @@ There are some tools to help you do this but to really understand how things wor
 Resources
 
 * http://docs.pwntools.com/en/stable/shellcraft/thumb.html
+* https://azeria-labs.com/writing-arm-shellcode/
 * radare2 ragg2
