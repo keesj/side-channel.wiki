@@ -60,6 +60,7 @@ The what and why of hardware security
 * FTDI and clones
 * FPGA (Implementing a protocol)
 * Wireless [[RF]]
+* [[CanBus]]
 
 
 ## Tools and tricks
