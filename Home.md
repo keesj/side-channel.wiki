@@ -111,6 +111,7 @@ The what and why of hardware security
 * Information about processes
 * [[Hardware challenges]]
 * Kernel related problems (and mitigations) https://github.com/hardenedlinux/grsecurity-101-tutorials/blob/master/kernel_mitigation.md
+* Usb in a nutshell http://www.beyondlogic.org/usbnutshell/usb1.shtml
 ## Crypto
 
 * [[Whitebox]] (at attacks)
