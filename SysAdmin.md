@@ -88,3 +88,10 @@ Normally I do a du -k | sort -n to find the biggest files in the system and do a
 
 shutter is a very nice application to create nice screen shots and it works
 much better than say "print screen" of xwd --root | convert - ss.png.
+
+# http server
+
+```
+python2 -m SimpleHTTPServer 8080 
+python3 -m http.server 8080
+```
