@@ -20,5 +20,6 @@ Generic FPGA board like http://papilio.cc/
 
 # Tools
 * [GHDL simlator](https://github.com/ghdl/ghdl.git)
+* http://ghdl.readthedocs.io/en/latest/index.html
 * Project IceStorm: Full open source verilog toolchain(vhdl missing) but aweseome work on creating a full open source core and nice tool to generate cores
 * http://www.clifford.at/icestorm/
