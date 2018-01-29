@@ -18,5 +18,7 @@ CW https://newae.com/tools/chipwhisperer/
 Datenkrate http://datenkrake.org/ -> training https://toothless.co/trainings/
 Generic FPGA board like http://papilio.cc/
 
-Project IceStorm: Full open source verilog toolchain(vhdl missing) but aweseome work on creating a full open source core and nice tool to generate cores
-http://www.clifford.at/icestorm/
+# Tools
+* [GHDL simlator](https://github.com/ghdl/ghdl.git)
+* Project IceStorm: Full open source verilog toolchain(vhdl missing) but aweseome work on creating a full open source core and nice tool to generate cores
+* http://www.clifford.at/icestorm/
