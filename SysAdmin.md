@@ -39,7 +39,7 @@ RemoteForward 2222 localhost:22
 # On the server / remove machine we create a ssh config file
 # and with this file we make sure that when we connect back to our local 
 # machine we also allo dymamic port forward (We are creating a socks server)
-Host forwarch-machine-alias
+Host fwd
 User fwd
 HostName 127.0.0.1
 Port 2222
