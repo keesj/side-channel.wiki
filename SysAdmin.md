@@ -68,8 +68,8 @@ Start a sock5 proxy on the remote server (this requires to commands)
 
 
 ```
-ssh -A -R 127.0.0.1:2222:127.0.0.1:22 remote-machine
-ssh -D 1080 -p 2222 fwd@localhost
+ssh remote-machine
+ssh fwd 
 ```
 
 apt-get install what you want using
