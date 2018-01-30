@@ -6,6 +6,7 @@ Resources:
 
 * [Building a CPLD based board (using kicad)](https://startingelectronics.org/projects/xilinx-CPLD-board/)
 * [Corespoding VHDL course](https://startingelectronics.org/software/VHDL-CPLD-course/)
+* [VHDL more realistic coding/testbench](https://www.embeddedrelated.com/showarticle/266/vhdl-tutorial-a-practical-example-part-3-vhdl-testbench.php)
 
 Soft cores:
 * [ZPU very cool project impementing a CPU with RAM](https://github.com/zylin/zpu)
