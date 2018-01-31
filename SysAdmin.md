@@ -80,6 +80,21 @@ proxychains apt-get update
 proxychains apt-get upgrade
 ```
 
+## Adding a http proxy on top of the socks proxy.
+
+[Based on this post](https://medium.com/@jamesjefferyuk/how-to-use-npm-behind-a-socks-proxy-c81d6f51dff8) 
+
+```
+proxychains apt-get install polipo
+append the following to /etc/polipo/config (try polipo -v to get variables or polipo from the command line to see possible errors)
+socksParentProxy = 127.0.0.1:1080
+socksProxyType = socks5
+proxyPort = 8123
+```
+
+npm config set proxy http://127.0.0.1:8123
+npm config set https-proxy http://127.0.0.1:8123
+
 # Disk Full!
 
 Normally I do a du -k | sort -n to find the biggest files in the system and do a quick cleanup. The best utility I think remains kdirstat but it is becomming hard to install. If du -k | sort -n does not work I normally end up rediscovering ncdu. the pretty near command line interface to find big files
