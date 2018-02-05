@@ -27,6 +27,6 @@ to get different information about the operation: the Time it takes, finding dat
 * [very nice jlsca-tutorials on doing DPA on the riscure challenge board](https://github.com/ikizhvatov/jlsca-tutorials/blob/master/rhme2-escalate.ipynb) Capturing done using the ChipWhisperere
 
 # Books/documents
-
+[ENHANCING ELECTROMAGNETIC SIDE-CHANNEL ANALYSIS IN AN OPERATIONAL ENVIRONMENT](http://www.dtic.mil/dtic/tr/fulltext/u2/a589268.pdf)
 * [Differential Power Analysis](http://www.cse.msstate.edu/~ramkumar/DPA.pdf)
 * [dpabook](http://dpabook.iaik.tugraz.at/)
