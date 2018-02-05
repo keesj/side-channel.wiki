@@ -6,5 +6,6 @@
 
 Needs research:
 
+* [Self hosted stuff](https://github.com/Kickball/awesome-selfhosted)
 * [static analisys tool related to r2](https://github.com/vivisect/vivisect)
 * [github repo with sca tools/pointers](https://github.com/SideChannelMarvels)
