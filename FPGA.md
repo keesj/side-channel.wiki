@@ -29,4 +29,5 @@ Generic FPGA board like http://papilio.cc/
 
 # Links
 
+* [Type conversion](http://www.bitweenie.com/listings/vhdl-type-conversion/)
 * [logi board and nice posts/git repo](http://valentfx.com/)
