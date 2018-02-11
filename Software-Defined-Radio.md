@@ -20,5 +20,7 @@ Tempest attack against crypto
 
 https://www.theregister.co.uk/2017/06/23/aes_256_cracked_50_seconds_200_kit/
 
+Using smaller windows for DFT 
+http://flothesof.github.io/FFT-window-properties-frequency-analysis.html
 German (more in details info)
 http://mirror.netcologne.de/CCC/events/eh2017/h264-hd/eh17-8571-deu-SDR_as_Side_Channel_Attack_Platform_hd.mp4
