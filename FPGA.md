@@ -26,6 +26,8 @@ Generic FPGA board like http://papilio.cc/
 * Project IceStorm: Full open source verilog toolchain(vhdl missing) but aweseome work on creating a full open source core and nice tool to generate cores
 * http://www.clifford.at/icestorm/
 
+* Testing your code
+http://www.tkt.cs.tut.fi/kurssit/50200/S15/Kalvot/Lecture%208%20-%20VHDL%20Test%20Benches.pdf
 
 # Links
 
