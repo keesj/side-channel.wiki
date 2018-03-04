@@ -6,8 +6,7 @@ Software
 * [pothos-sdr, new and maintained](https://github.com/pothosware/pothos-sdr/wiki)
 * [Awesome and easy inspectrum](https://github.com/miek/inspectrum) Offline radio signal analyser 
 * [Gqrx gnuradio front-end](http://gqrx.dk/)
-
-
+* [Learn DVB](http://www.pabr.org/radio/leandvb/leandvb.en.html)
 Hardware
 
 * [HackRF](https://greatscottgadgets.com/hackrf/)
