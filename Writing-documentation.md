@@ -63,3 +63,7 @@ http://ckeditor.com/forums/CKEditor-3.x/Modern-Wiki-Editor  the editor used in m
 
 For generating PDF reports 
 http://www.reportlab.com/ looks good (but may tool use latex pdflatex and similar)
+
+
+https://pyroom.org/ 
+https://gottcode.org/focuswriter/
