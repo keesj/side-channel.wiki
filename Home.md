@@ -61,7 +61,7 @@ The what and why of hardware security
 * FPGA (Implementing a protocol)
 * Wireless [[RF]]
 * [[CanBus]]
-
+* [[EE]]
 
 ## Tools and tricks
 
