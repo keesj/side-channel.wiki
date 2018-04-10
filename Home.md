@@ -33,6 +33,7 @@ The what and why of hardware security
 * [[Fuzzing]]
 * [[PrivilegeEscalation]]
 * Design problems (algorithm usage/RNG/entropy/trust)
+* [[Exploitation]]
 
 ## Hardware techniques 
 
