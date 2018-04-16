@@ -13,3 +13,6 @@ https://www.sump.org/projects/analyzer/fpga/
 HW:
 https://blackmesalabs.wordpress.com/2016/10/24/sump2-96-msps-logic-analyzer-for-22/
 Papilio board http://papilio.cc/index.php?n=Papilio.SumpLogicAnalyzer
+
+
+http://essentialscrap.com/dsoquad/usb.html (usb analyzer running on dso-quad-usb)
