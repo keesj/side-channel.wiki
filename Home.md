@@ -88,6 +88,8 @@ The what and why of hardware security
 * Witchcraft Compiler Collection https://github.com/endrazine/wcc
 * [[SymbolicExecution]] 
 * [[DeepLearning]]
+* [[OpenCL]]
+
 
 
 ## Interface bypass
