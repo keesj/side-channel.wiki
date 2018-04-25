@@ -34,3 +34,5 @@ http://www.tkt.cs.tut.fi/kurssit/50200/S15/Kalvot/Lecture%208%20-%20VHDL%20Test%
 * [Type conversion](http://www.bitweenie.com/listings/vhdl-type-conversion/)
 * [logi board and nice posts/git repo](http://valentfx.com/)
 * [good documentation on proper circuits](https://eewiki.net/pages/viewpage.action?pageId=4096096)
+
+http://chiphack.org/ (leanr verilog)
