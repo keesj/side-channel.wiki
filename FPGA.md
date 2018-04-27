@@ -36,3 +36,7 @@ http://www.tkt.cs.tut.fi/kurssit/50200/S15/Kalvot/Lecture%208%20-%20VHDL%20Test%
 * [good documentation on proper circuits](https://eewiki.net/pages/viewpage.action?pageId=4096096)
 
 http://chiphack.org/ (leanr verilog)
+
+On timing of signals and Clock and 
+Synchronization
+http://www.tkt.cs.tut.fi/kurssit/50200/S15/Kalvot/Lecture%2012-13%20-%20Clock%20and%20Synchronization.pdf
