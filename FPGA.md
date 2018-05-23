@@ -41,5 +41,9 @@ On timing of signals and Clock and
 Synchronization
 http://www.tkt.cs.tut.fi/kurssit/50200/S15/Kalvot/Lecture%2012-13%20-%20Clock%20and%20Synchronization.pdf
 
+VHDL Cookbook 
+https://tams-www.informatik.uni-hamburg.de/vhdl/doc/cookbook/VHDL-Cookbook.pdf
+
+
 wtfpgamanual
 https://github.com/securelyfitz/WTFpga/blob/master/wtfpgamanual.pdf
