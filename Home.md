@@ -69,7 +69,7 @@ The what and why of hardware security
 * Compiler
 * Linker
 * [[Debuggers]]
-* Radar2 hex edit
+* [[Radare2]]
 * [[Serial]]/tty/ts
 * Python
  * struct/exect/ctype/pwntools
