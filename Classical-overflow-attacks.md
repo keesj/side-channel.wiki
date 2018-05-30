@@ -27,3 +27,11 @@ The [execstack](http://www.tutorialspoint.com/unix_commands/execstack.htm) tool 
 
 * [IOarm wargame](http://ioarm.netgarage.org/) Upload your ARM exploints 
 * [protostar (arm variant)](https://github.com/VerSprite/exploit-exercises-arm)
+
+https://en.wikipedia.org/wiki/Core_War
+
+
+http://www.dynamorio.org/
+
+
+LD_DEBUG=all LD_PRELOAD=./printhack.so hello 2>&1
