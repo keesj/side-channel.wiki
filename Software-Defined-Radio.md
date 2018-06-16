@@ -26,3 +26,5 @@ https://kevinsprojects.wordpress.com/2014/12/13/short-time-fourier-transform-usi
 
 German (more in details info)
 http://mirror.netcologne.de/CCC/events/eh2017/h264-hd/eh17-8571-deu-SDR_as_Side_Channel_Attack_Platform_hd.mp4
+
+https://www.hamdigitaal.nl/download/algemene-informatie/SDR4Engineers.pdf
