@@ -32,3 +32,8 @@ https://www.hamdigitaal.nl/download/algemene-informatie/SDR4Engineers.pdf
 http://luaradio.io/ (lua based sdr)
 
 https://en.wikipedia.org/wiki/Spectral_density_estimation look at
+
+books:
+https://www.amazon.com/Software-Receiver-Design-Richard-Johnson-ebook/dp/B00E3UR92A 
+
+A Foundation in Digital Communication Amos Lapidoth (via KotH)
