@@ -30,3 +30,5 @@ http://mirror.netcologne.de/CCC/events/eh2017/h264-hd/eh17-8571-deu-SDR_as_Side_
 https://www.hamdigitaal.nl/download/algemene-informatie/SDR4Engineers.pdf
 
 http://luaradio.io/ (lua based sdr)
+
+https://en.wikipedia.org/wiki/Spectral_density_estimation look at
