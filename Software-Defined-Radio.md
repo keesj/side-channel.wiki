@@ -45,3 +45,7 @@ SIGNAL PROCESSING
 FOR COMMUNICATIONS
 
 http://fourierandwavelets.org/FSP_v1.1_2014.pdf , intro digital comms by Madhow, Software defined receiver by Johnson,
+
+Pulse blanking:
+https://ieeexplore.ieee.org/document/7530549/
+https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2004RS003155
