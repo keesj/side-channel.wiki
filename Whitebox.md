@@ -9,3 +9,7 @@ https://doar-e.github.io/blog/2015/02/08/spotlight-on-an-unprotected-aes128-whit
 
 White-Box Cryptography: pdf
 https://www.esat.kuleuven.be/cosic/publications/thesis-152.pdf
+
+
+
+http://www.whiteboxcrypto.com/news.php
