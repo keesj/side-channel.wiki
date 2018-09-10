@@ -114,3 +114,9 @@ python3 -m http.server 8080
 
 
 gromit-mpx for drawing on the screen
+
+
+# VPN
+OpenVPN.. is really hard
+
+https://www.wireguard.com/ is hot
