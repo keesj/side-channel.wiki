@@ -84,6 +84,7 @@ The what and why of hardware security
 * [Writing documentation](Writing documentation / Collaborative editing)
 * [[LXC containers]]
 * [[SysAdmin]]
+* [[SysAdminMysql]]
 * [[SideChannelSoftware]] Side channel software
 * Witchcraft Compiler Collection https://github.com/endrazine/wcc
 * [[SymbolicExecution]] 
