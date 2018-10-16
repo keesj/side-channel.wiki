@@ -7,3 +7,5 @@ Requirements for such a microscope are
 * Working surface. The surface area to work with needs to accomodate for putting a larger PCB and doing soldering. It is therefore advisable to use a "boom"
 * Steroscopic vision. Being able to see depth makes a huge difference
 * Camera. To document the work it is nice if one can take pictures/videos hence it is nice if the device functions as trinocular and an additional camera can be mounted.
+
+https://www.amscope.com/stereo-microscopes/boom-stands/7x-45x-simul-focal-stereo-zoom-microscope-on-dual-arm-boom-stand-with-144-led-ring-light-and-5mp-camera.html
