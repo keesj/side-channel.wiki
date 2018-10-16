@@ -63,6 +63,7 @@ The what and why of hardware security
 * Wireless [[RF]]
 * [[CanBus]]
 * [[EE]]
+* [[Microscope]]
 
 ## Tools and tricks
 
