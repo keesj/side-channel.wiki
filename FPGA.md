@@ -37,6 +37,8 @@ http://www.tkt.cs.tut.fi/kurssit/50200/S15/Kalvot/Lecture%208%20-%20VHDL%20Test%
 
 http://chiphack.org/ (leanr verilog)
 
+https://discourse.tinyfpga.com/t/i-need-some-help-with-my-very-first-fpga-board-a1/660/6 (link to https://hdlbits.01xz.net/wiki/Main_Page ) pretty nice
+
 On timing of signals and Clock and 
 Synchronization
 http://www.tkt.cs.tut.fi/kurssit/50200/S15/Kalvot/Lecture%2012-13%20-%20Clock%20and%20Synchronization.pdf
