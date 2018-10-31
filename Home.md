@@ -92,6 +92,7 @@ The what and why of hardware security
 * [[DeepLearning]]
 * [[OpenCL]]
 
+* [[UML/Visualisation]]
 
 
 ## Interface bypass
