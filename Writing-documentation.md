@@ -67,3 +67,12 @@ http://www.reportlab.com/ looks good (but may tool use latex pdflatex and simila
 
 https://pyroom.org/ 
 https://gottcode.org/focuswriter/
+
+
+# Distributed code review ??
+
+Based on a git branch with comments
+* Using different branches for topics?
+* Using a tools like TODO hightlight,gitlens, and tree-
+
+https://github.com/google/git-appraise ?
