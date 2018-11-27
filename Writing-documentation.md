@@ -78,3 +78,4 @@ Based on a git branch with comments
 https://github.com/google/git-appraise ?
 
 fast code review (vs code)
+git tree compare
