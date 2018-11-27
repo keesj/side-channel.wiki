@@ -76,3 +76,5 @@ Based on a git branch with comments
 * Using a tools like TODO hightlight,gitlens, and tree-
 
 https://github.com/google/git-appraise ?
+
+fast code review (vs code)
