@@ -102,7 +102,7 @@ Normally I do a du -k | sort -n to find the biggest files in the system and do a
 # Screenshots:
 
 shutter is a very nice application to create nice screen shots and it works
-much better than say "print screen" of xwd --root | convert - ss.png.
+much better than say "print screen" of xwd --root | convert - ss.png". In more recent version of x (using wayland) the perl based shutter is no longer fully functional. I am currently testing flameshot 
 
 # http server
 
