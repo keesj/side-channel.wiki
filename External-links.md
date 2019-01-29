@@ -4,6 +4,8 @@
 
 * [Wiki devoted to information about digital forensics](http://forensicswiki.org/wiki/Main_Pagehttp://forensicswiki.org/wiki/Main_Page)
 
+* pip install urlclean for cleaning google url crap
+
 Needs research:
 
 * [Self hosted stuff](https://github.com/Kickball/awesome-selfhosted)
