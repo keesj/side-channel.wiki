@@ -7,3 +7,9 @@ to perform annotations. (this branch does not need to be kept compiling but migh
 Next when you want to look at the annocations / remarks you can use one of the following tools:
 
 https://github.com/wspringer/difr
+
+
+Pretty print it
+
+enscript -1rG --line-numbers -p out.ps --highlight=python \
+  -c inputfile.py
