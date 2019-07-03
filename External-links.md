@@ -6,6 +6,8 @@
 
 * pip install urlclean for cleaning google url crap
 
+* [sh completion](https://iridakos.com/tutorials/2018/03/01/bash-programmable-completion-tutorial.html) Nice
+
 Needs research:
 
 * [Self hosted stuff](https://github.com/Kickball/awesome-selfhosted)
