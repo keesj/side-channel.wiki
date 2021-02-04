@@ -12,6 +12,8 @@ Linux dmesg::
    [  118.506408] usb 1-9: Manufacturer: MACROSILICON
    [  118.508064] uvcvideo: Found UVC 1.00 device USB Video (534d:2109)
 
+`Blog post about getting the device to work under Linux <http://spawn.link/microsilicon-hdmi-capture-device-534d2109/>`_
+
 
 `Web link <https://www.banggood.com/Mini-USB-3_0-HD-1080P-60Hz-HDMI-to-USB-Video-Capture-Card-Game-Recording-Box-for-Youtube-Live-Streaming-Broadcast-Game-Recording-p-1727292.html>`_
 
