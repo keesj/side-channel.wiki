@@ -17,6 +17,11 @@ It is not directly possible to measure the state changes when for instance measu
 Crypto algorithms in use today (AES/RSA) have been proven quite safe in terms of algorithms e.g. with what we currently know it is not possible to (brute force) attack the current algorithms(their algorithmic complexity is high enough) if the implementation is safe. Still the type of attacks used against algorithms when doing DPA or SPA is of a different kind. Side channel attack on crypto take advantage of being able
 to get different information about the operation: the Time it takes, finding data dependent operation (modular exponentiation) or the in between results of an operation (for example after the first or last round of AES).
 
+# Far field
+
+
+https://www.youtube.com/watch?v=K7wqwOzD1Yw
+https://www.youtube.com/watch?v=cs08QSIbp-A
 
 
 # Resources
@@ -30,3 +35,4 @@ to get different information about the operation: the Time it takes, finding dat
 [ENHANCING ELECTROMAGNETIC SIDE-CHANNEL ANALYSIS IN AN OPERATIONAL ENVIRONMENT](http://www.dtic.mil/dtic/tr/fulltext/u2/a589268.pdf)
 * [Differential Power Analysis](http://www.cse.msstate.edu/~ramkumar/DPA.pdf)
 * [dpabook](http://dpabook.iaik.tugraz.at/)
+
