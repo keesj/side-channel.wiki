@@ -94,6 +94,7 @@ The what and why of hardware security
 * [[SoftwareScanning]]
 * [[UML-Visualisation]]
 * [[Reporting]]
+* https://book.hacktricks.xyz/ 
 
 
 ## Interface bypass
