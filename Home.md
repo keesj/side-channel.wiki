@@ -93,6 +93,7 @@ The what and why of hardware security
 * [[OpenCL]]
 * [[SoftwareScanning]]
 * [[UML-Visualisation]]
+* [[Reporting]]
 
 
 ## Interface bypass
