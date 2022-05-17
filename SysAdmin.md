@@ -119,4 +119,21 @@ gromit-mpx for drawing on the screen
 # VPN
 OpenVPN.. is really hard
 
-https://www.wireguard.com/ is hot
+https://www.wireguard.com/ is hot .. and awesome and more
+
+# Resize
+
+Resize a "live" partition (command line)
+
+```
+swapoff -a
+vim /etc/fstab
+fdisk /dev/sda
+d 2
+w
+parted /dev/sda
+resizepart 1
+400000
+resize2fs /dev/sda1
+```
+
