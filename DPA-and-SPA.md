@@ -30,6 +30,10 @@ https://www.youtube.com/watch?v=cs08QSIbp-A
 * [Noobs 2 side channel attacks](http://www.cryptofails.com/post/70097430253/crypto-noobs-2-side-channel-attacks)
 * [Riscure open source side channel tool](https://github.com/Riscure/Jlsca Riscure open source side channel toolkit)
 * [very nice jlsca-tutorials on doing DPA on the riscure challenge board](https://github.com/ikizhvatov/jlsca-tutorials/blob/master/rhme2-escalate.ipynb) Capturing done using the ChipWhisperere
+* https://reassure.eu/
+  * https://reassure.eu/ressources/
+    * [GILES, a side-channel and fault injection emulator](https://github.com/sca-research/GILES)
+    * [ELMO, a side-channel emulator](https://github.com/bristol-sca/ELMO)
 
 # Books/documents
 [ENHANCING ELECTROMAGNETIC SIDE-CHANNEL ANALYSIS IN AN OPERATIONAL ENVIRONMENT](http://www.dtic.mil/dtic/tr/fulltext/u2/a589268.pdf)
