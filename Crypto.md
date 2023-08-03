@@ -3,3 +3,7 @@ http://www.dtc.umn.edu/~odlyzko/doc/arch/rsa.attack.pdf
 
 
 [[PQC]]
+
+[Generic Attacks against
+Cryptographic Hardware through Long-Range Deep Learning
+](https://github.com/keesj/side-channel/files/12249202/2306.07249.pdf)
