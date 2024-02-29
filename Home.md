@@ -95,6 +95,7 @@ The what and why of hardware security
 * [[SoftwareScanning]]
 * [[UML-Visualisation]]
 * [[Reporting]]
+* [[Rust]]
 * https://book.hacktricks.xyz/ 
 
 
