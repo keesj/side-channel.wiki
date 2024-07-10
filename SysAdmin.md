@@ -46,7 +46,13 @@ Port 2222
 DynamicForward 1080
 ```
 
- 
+# ssh key in combo with agent.
+
+it is possible to configure **the public key** to use 
+Host USER1.git
+  User git
+  HostName github.com
+  IdentityFile ~/.ssh/USER1.id_rsa.pub
 
 Install proxychains on the remote-machine (apt-get download proxychains locally followed by scp *.deb to remote machine and dpkg -i *.deb)
 
@@ -57,12 +63,14 @@ scp *.deb server:
 root@server> dpkg -i *.deb
 ```
 
-Configure proxychain: edit /etc/proxychains.conf so the last line looks like   
+Configure proxychain: edit /etc/proxychains.conf or .proxychains/proxychains.conf so the last line looks like   
 
 
 ```
 socks5     127.0.0.1 1080
 ```
+
+
 
 Start a sock5 proxy on the remote server (this requires to commands)
 
@@ -91,6 +99,8 @@ socksParentProxy = 127.0.0.1:1080
 socksProxyType = socks5
 proxyPort = 8123
 ```
+
+
 
 npm config set proxy http://127.0.0.1:8123
 npm config set https-proxy http://127.0.0.1:8123
