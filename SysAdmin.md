@@ -49,10 +49,13 @@ DynamicForward 1080
 # ssh key in combo with agent.
 
 it is possible to configure **the public key** to use 
+
+```
 Host USER1.git
   User git
   HostName github.com
   IdentityFile ~/.ssh/USER1.id_rsa.pub
+```
 
 Install proxychains on the remote-machine (apt-get download proxychains locally followed by scp *.deb to remote machine and dpkg -i *.deb)
 
