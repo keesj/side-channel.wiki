@@ -49,3 +49,6 @@ https://tams-www.informatik.uni-hamburg.de/vhdl/doc/cookbook/VHDL-Cookbook.pdf
 
 wtfpgamanual
 https://github.com/securelyfitz/WTFpga/blob/master/wtfpgamanual.pdf
+
+Vivado from the command line
+https://itsembedded.com/dhd/vivado_sim_1/
