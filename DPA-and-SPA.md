@@ -34,6 +34,8 @@ https://www.youtube.com/watch?v=cs08QSIbp-A
   * https://reassure.eu/ressources/
     * [GILES, a side-channel and fault injection emulator](https://github.com/sca-research/GILES)
     * [ELMO, a side-channel emulator](https://github.com/bristol-sca/ELMO)
+https://cryptography.gmu.edu/fobos/
+https://cryptography.gmu.edu/documentation/fobos3/tvgen/dut_protocol.html
 
 # Books/documents
 [ENHANCING ELECTROMAGNETIC SIDE-CHANNEL ANALYSIS IN AN OPERATIONAL ENVIRONMENT](http://www.dtic.mil/dtic/tr/fulltext/u2/a589268.pdf)
