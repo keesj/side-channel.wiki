@@ -27,6 +27,7 @@ Generic FPGA board like http://papilio.cc/
 * http://www.clifford.at/icestorm/
 
 * Verilog to CUDA https://github.com/NVlabs/GEM/blob/staged-aig-release/usage.md
+* https://research.nvidia.com/publication/2025-06_gem-gpu-accelerated-emulator-inspired-rtl-simulation
 
 * Testing your code
 http://www.tkt.cs.tut.fi/kurssit/50200/S15/Kalvot/Lecture%208%20-%20VHDL%20Test%20Benches.pdf
